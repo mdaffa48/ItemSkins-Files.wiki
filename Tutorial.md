@@ -7,7 +7,7 @@ On this page, you will learn some useful tutorials that might be used when using
 2. Make sure the file's name is unique because we're going to use that to identify the skin.
 3. Copy the contents of an [existing skin file](https://github.com/mdaffa48/ItemSkins-Files/blob/main/skins/darksaber.yml) to your new file
 4. Modify the contents so they will match and fit your needs.
-> Preview Skin is a client-based armor stand that has arms
+> Preview Skin is a client-based armor stand that has arms and is being teleported every tick
    - Change the material of the skin
    - Change the custom model data to the custom model data that you have configured on the resource pack.
    - (Optional) Change the permission to use the skin.
