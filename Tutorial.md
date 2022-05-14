@@ -18,5 +18,3 @@ On this page, you will learn some useful tutorials that might be used when using
      - Change the `available`, `unavailable`, and `physical skin` item details.
 5. Save the files and reload the plugin using `/itemskins reload` or restart the server
 6. If there are no errors in the console, you're good to go and the skin can be accessed on the gui.
-
-# Adding resource packs to your server
